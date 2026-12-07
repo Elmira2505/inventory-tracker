@@ -24,6 +24,6 @@ const catalogProduct = [
     new DigitalProduct_1.default("D5", "GIT HUB", 100, 7),
 ];
 for (const product of catalogProduct) {
-    console.log(`${product.displayDetails()} / with tax ${product.getPriceWithTax()}`);
+    console.log(`${product.displayDetails()}  |  with tax ${String(product.getPriceWithTax()).padStart(7)} $`);
 }
 //# sourceMappingURL=main.js.map

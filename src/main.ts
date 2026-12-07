@@ -21,6 +21,6 @@ const catalogProduct = [
 
 for (const product of catalogProduct) {
   console.log(
-    `${product.displayDetails()} / with tax ${product.getPriceWithTax()}`,
+    `${product.displayDetails()}  |  with tax ${String(product.getPriceWithTax()).padStart(7)} $`,
   );
 }

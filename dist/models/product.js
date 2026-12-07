@@ -11,7 +11,7 @@ class Product {
         this.price = price;
     }
     displayDetails() {
-        return `SKU: ${this.sku.padEnd(4)}, name: ${this.name.padEnd(10)} = ${String(this.price).padStart(5)}$`;
+        return `SKU: ${this.sku.padEnd(4)} |  name: ${this.name.padEnd(10)} = ${String(this.price).padStart(5)} $`;
     }
     getPriceWithTax() {
         return this.price * (Product.taxRate + 1);
